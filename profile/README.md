@@ -27,12 +27,12 @@ rule about no gated features.
 
 ### 📬 [ihasmail](https://github.com/Coffey-Labs/ihasmail) &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; AGPL-3.0
 
-**Immutable webmail for [Stalwart Mail Server](https://stalw.art).**
+**Immutable JMAP webmail.**
 
 A Gmail-class single-page client — mail, calendars, contacts, files and Sieve
 filters — that speaks only JMAP. No IMAP, no SMTP, no database, and with
 `IMMUTABLE=1` no writable filesystem either: everything durable belongs to
-Stalwart, and the container is disposable. Settings live in the account's own
+the mail server, and the container is disposable. Settings live in the account's own
 JMAP Files rather than the browser, so the app itself stays stateless.
 
 Three-pane conversation view with Gmail search operators and shortcuts, a
